@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Reforma Tributária — Guia Simples</title>
+<meta name="claude:search" content="Guia simples e educativo sobre a reforma tributária do consumo no Brasil, com quatro abas: o que é, impostos (IVA dual, CBS, IBS e Imposto Seletivo), debates com pontos de vista diferentes e prazos da transição de 2026 a 2033. Visual azul, pensado para celular.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#f8fafc;--card:#fff;--ink:#1e293b;--title:#1e3a8a;--blue:#0284c7;--mut:#64748b;--bd:#e2e8f0;--soft:#f1f5f9;--hl:#f0f9ff;--sh:0 4px 18px rgba(30,58,138,.07)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1220;--card:#131c2e;--ink:#e6ecf5;--title:#9db8ff;--blue:#38bdf8;--mut:#94a3b8;--bd:#24304a;--soft:#18233a;--hl:#10243a;--sh:0 4px 18px rgba(0,0,0,.35)}}
+:root[data-theme="dark"]{--bg:#0b1220;--card:#131c2e;--ink:#e6ecf5;--title:#9db8ff;--blue:#38bdf8;--mut:#94a3b8;--bd:#24304a;--soft:#18233a;--hl:#10243a;--sh:0 4px 18px rgba(0,0,0,.35)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Roboto,system-ui,sans-serif;font-size:18px;line-height:1.7;-webkit-text-size-adjust:100%}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--card);border-bottom:1px solid var(--bd);padding-top:env(safe-area-inset-top,0px)}
+.tabs{position:relative;display:flex;max-width:720px;margin:0 auto;padding:0 8px;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:1 0 auto;background:none;border:0;font:700 17px Roboto,sans-serif;color:var(--mut);padding:18px 14px;cursor:pointer;transition:color .25s;white-space:nowrap;-webkit-tap-highlight-color:transparent}
+.tab:hover{color:var(--ink)}
+.tab[aria-selected="true"]{color:var(--blue)}
+.ind{position:absolute;bottom:0;left:0;height:3px;border-radius:3px 3px 0 0;background:var(--blue);transition:transform .35s cubic-bezier(.4,0,.2,1),width .35s cubic-bezier(.4,0,.2,1)}
+.hero{background:linear-gradient(135deg,#1e3a8a,#0284c7);color:#fff;text-align:center;padding:52px 24px 96px}
+.hero h1{margin:0 0 14px;font-size:clamp(34px,9vw,48px);line-height:1.15;font-weight:700}
+.hero p{margin:0 auto;max-width:520px;font-size:clamp(18px,4.6vw,21px);opacity:.95}
+main{max-width:720px;margin:-64px auto 0;padding:0 16px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:24px;box-shadow:var(--sh);padding:28px 24px;margin-bottom:20px}
+h2{margin:0 0 14px;color:var(--title);font-size:clamp(26px,6.4vw,32px);line-height:1.25}
+p{margin:0 0 16px}
+.card p:last-child{margin-bottom:0}
+.panel{display:block;scroll-margin-top:84px}
+.panel.on{}
+@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.note{background:var(--hl);border-left:6px solid var(--blue);border-radius:6px 16px 16px 6px;padding:18px 20px;margin-top:20px}
+.list{margin-top:20px;border-radius:6px;overflow:hidden}
+.list .h{background:var(--soft);color:var(--title);font-weight:700;padding:14px 12px;border-bottom:1px solid var(--bd)}
+.list .r{padding:20px 12px;border-bottom:1px solid var(--bd);transition:background .2s}
+.list .r:hover{background:var(--soft)}
+.acc{background:var(--soft);border:1px solid var(--bd);border-radius:18px;margin-top:12px;overflow:hidden;transition:box-shadow .25s}
+.acc:hover{box-shadow:var(--sh)}
+.acc button{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;background:none;border:0;color:var(--ink);font:700 17px Roboto,sans-serif;text-align:left;padding:20px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.acc .pm{flex:0 0 auto;width:24px;text-align:center;font-size:24px;line-height:1;transition:transform .3s}
+.acc.open .pm{transform:rotate(180deg)}
+.body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease}
+.acc.open .body{grid-template-rows:1fr}
+.body>div{overflow:hidden}
+.body ul{margin:0;padding:0 20px 20px 40px;font-size:17px}
+.body li{margin-bottom:8px}
+.step{background:var(--soft);border:1px solid var(--bd);border-radius:18px;padding:20px 22px;margin-top:14px;transition:transform .2s,box-shadow .2s}
+.step:active,.step:hover{transform:translateY(-2px);box-shadow:var(--sh)}
+.step b{display:block;color:var(--blue);font-size:22px;margin-bottom:2px}
+footer{max-width:720px;margin:12px auto 0;padding:16px 24px 40px;text-align:center;color:var(--mut);font-size:16px}
+.qp{display:flex;gap:6px;margin:20px 0 18px}
+.qp i{flex:1;height:8px;border-radius:4px;background:var(--bd);transition:background .3s}
+.qp i.cur{background:var(--blue)}.qp i.ok{background:#16a34a}.qp i.no{background:#dc2626}
+.qq{font-weight:700;font-size:20px;line-height:1.4;margin:0 0 6px}
+.qo{display:block;width:100%;text-align:left;margin-top:10px;padding:16px 18px;border-radius:16px;border:1px solid var(--bd);background:var(--soft);color:var(--ink);font:500 17px Roboto,sans-serif;cursor:pointer;transition:transform .15s,background .25s,border-color .25s;-webkit-tap-highlight-color:transparent}
+.qo:hover:not(:disabled){transform:translateY(-1px);border-color:var(--blue)}
+.qo:disabled{cursor:default}
+.qo.ok{border-color:#16a34a;background:rgba(22,163,74,.15)}
+.qo.no{border-color:#dc2626;background:rgba(220,38,38,.15)}
+.qx{margin-top:14px;padding:14px 16px;border-radius:14px;background:var(--hl);border-left:5px solid var(--blue);font-size:16px;animation:in .35s ease both}
+.btn{display:block;width:100%;margin-top:16px;padding:16px;border:0;border-radius:16px;background:var(--blue);color:#fff;font:700 17px Roboto,sans-serif;cursor:pointer;transition:transform .15s,filter .2s}
+.btn:hover{filter:brightness(1.08)}.btn:active{transform:scale(.98)}
+.res{position:relative;overflow:hidden;text-align:center;padding-top:8px}
+.res h3{margin:10px 0 4px;font-size:clamp(24px,6.4vw,30px);line-height:1.3;color:var(--title);animation:pop .7s cubic-bezier(.2,1.6,.4,1) both}
+.res .em{font-size:56px;line-height:1;animation:pop .7s .1s cubic-bezier(.2,1.6,.4,1) both}
+.best{color:var(--mut);font-size:15px;margin:0 0 6px}
+.hist{text-align:left;margin-top:18px}
+.hi{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 2px;border-bottom:1px solid var(--bd);font-size:17px;animation:in .4s ease both}
+.hi span:first-child{flex:1}
+.tg{font-weight:700;white-space:nowrap;padding:4px 12px;border-radius:99px;font-size:15px}
+.tg.ok{color:#15803d;background:rgba(22,163,74,.15)}
+.tg.no{color:#b91c1c;background:rgba(220,38,38,.15)}
+@media (prefers-color-scheme:dark){.tg.ok{color:#4ade80}.tg.no{color:#f87171}}
+.cf{position:absolute;top:-16px;width:9px;height:14px;border-radius:2px;pointer-events:none;animation:fall 2.4s ease-in forwards}
+@keyframes fall{to{transform:translateY(520px) rotate(600deg);opacity:0}}
+@keyframes pop{from{transform:scale(.4);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<nav><div class="tabs" role="tablist" aria-label="Seções">
+<button class="tab" role="tab" id="t0" aria-controls="p0" aria-selected="true">O que é</button>
+<button class="tab" role="tab" id="t1" aria-controls="p1" aria-selected="false" tabindex="-1">Impostos</button>
+<button class="tab" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Debates</button>
+<button class="tab" role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">Prazos</button>
+<button class="tab" role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1">Perguntas</button>
+<span class="ind" id="ind"></span></div></nav>
+
+<header class="hero"><h1>Reforma Tributária</h1><p>Entenda de forma simples o que muda nos impostos sobre consumo no Brasil.</p></header>
+
+<main id="main">
+<section class="panel on" id="p0" role="tabpanel" aria-labelledby="t0"><div class="card">
+<h2>O que é?</h2>
+<p>Segundo o Ministério da Fazenda e o Congresso Nacional, a Reforma Tributária muda as regras dos impostos cobrados sobre produtos e serviços. A ideia central é juntar vários impostos parecidos para deixar o sistema mais simples.</p>
+<div class="note"><b>Tributo</b> é o valor pago por pessoas e empresas ao governo para manter serviços públicos, como saúde, educação e transporte.</div>
+</div></section>
+
+<section class="panel" id="p1" role="tabpanel" aria-labelledby="t1"><div class="card">
+<h2>Como os impostos mudam?</h2>
+<p>Com a Emenda Constitucional 132, cinco tributos sobre consumo dão lugar ao <b>IVA Dual</b> (Imposto sobre Valor Agregado dividido em duas partes) e ao <b>Imposto Seletivo</b>.</p>
+<div class="list">
+<div class="h">Novos impostos (3)</div>
+<div class="r"><b>CBS</b> — federal</div>
+<div class="r"><b>IBS</b> — estados e municípios</div>
+<div class="r"><b>Imposto Seletivo</b> — itens nocivos à saúde ou ao meio ambiente</div>
+</div></div></section>
+
+<section class="panel" id="p2" role="tabpanel" aria-labelledby="t2"><div class="card">
+<h2>Diferentes pontos de vista</h2>
+<div class="acc"><button aria-expanded="false">O que dizem os defensores? <span class="pm">+</span></button>
+<div class="body"><div><ul>
+<li>O sistema fica mais simples, com menos regras e menos burocracia.</li>
+<li>O consumidor passa a ver com mais clareza quanto de imposto paga.</li>
+<li>Acaba a cobrança de imposto sobre imposto, pois a empresa desconta o que pagou nas compras.</li>
+</ul></div></div></div>
+<div class="acc"><button aria-expanded="false">Quais são as preocupações? <span class="pm">+</span></button>
+<div class="body"><div><ul>
+<li>Alguns setores, como o de serviços, temem pagar mais do que pagam hoje.</li>
+<li>A transição é longa e complexa, e empresas precisam adaptar sistemas e rotinas.</li>
+<li>As alíquotas finais ainda dependem de regulamentação, o que gera dúvidas.</li>
+</ul></div></div></div>
+</div></section>
+
+<section class="panel" id="p3" role="tabpanel" aria-labelledby="t3"><div class="card">
+<h2>Cronograma de transição</h2>
+<p>A troca acontece aos poucos para dar tempo de adaptação às empresas e aos governos.</p>
+<div class="step"><b>2026</b>Início da fase de testes dos novos tributos.</div>
+<div class="step"><b>2027 a 2032</b>Etapas graduais de ajuste e redução dos impostos antigos.</div>
+<div class="step"><b>2033</b>Conclusão da transição com o novo modelo em vigor.</div>
+</div></section>
+<section class="panel" id="p4" role="tabpanel" aria-labelledby="t4"><div class="card" id="quiz">
+<h2>Perguntas</h2>
+<p>Teste o que você aprendeu: são 5 perguntas rápidas.</p>
+<div id="qbox"></div>
+</div></section>
+</main>
+
+<footer>Conteúdo educativo baseado em informações oficiais do governo federal e do Congresso Nacional.</footer>
+
+<script>
+(function(){
+var tabs=[].slice.call(document.querySelectorAll(".tab")),panels=[].slice.call(document.querySelectorAll(".panel")),ind=document.getElementById("ind");
+function move(){document.body.style.paddingTop=document.querySelector("nav").offsetHeight+"px";var t=tabs.filter(function(x){return x.getAttribute("aria-selected")=="true"})[0];
+ ind.style.width=t.offsetWidth+"px";ind.style.transform="translateX("+t.offsetLeft+"px)"}
+var lock=0;function go(i,scroll){
+ tabs.forEach(function(t,j){t.setAttribute("aria-selected",j==i);t.tabIndex=j==i?0:-1});
+ 
+ move();tabs[i].scrollIntoView({inline:"center",block:"nearest",behavior:"smooth"});
+ if(scroll){var y=panels[i].getBoundingClientRect().top+window.pageYOffset-document.querySelector("nav").offsetHeight-12;lock=Date.now()+900;window.scrollTo({top:y,behavior:"smooth"})}
+}
+tabs.forEach(function(t,i){
+ t.addEventListener("click",function(){go(i,true)});
+ t.addEventListener("keydown",function(e){
+  var n=e.key=="ArrowRight"?(i+1)%5:e.key=="ArrowLeft"?(i+4)%5:-1;
+  if(n>=0){e.preventDefault();go(n,false);tabs[n].focus()}})});
+[].forEach.call(document.querySelectorAll(".acc button"),function(b){
+ b.addEventListener("click",function(){
+  var a=b.parentNode,o=a.classList.toggle("open");
+  b.setAttribute("aria-expanded",o);b.querySelector(".pm").textContent=o?"−":"+"})});
+window.addEventListener("scroll",function(){if(Date.now()<lock)return;var h=document.querySelector("nav").offsetHeight+40,c=0;panels.forEach(function(p,j){if(p.getBoundingClientRect().top<=h)c=j});if(window.innerHeight+window.pageYOffset>=document.body.scrollHeight-4)c=panels.length-1;if(tabs[c].getAttribute("aria-selected")!="true")go(c,false)},{passive:true});
+window.addEventListener("resize",move);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(move);
+move();
+})();
+</script>
+<script>
+(function(){
+var Q=[
+["Qual tributo substitui o PIS e a Cofins?",["IBS","CBS","Imposto Seletivo"],1,"A CBS é federal e substitui o PIS e a Cofins."],
+["Em que ano termina a transição para o novo modelo?",["2029","2031","2033"],2,"Em 2033 os antigos tributos sobre consumo deixam de existir."],
+["O que é o split payment?",["Imposto recolhido já no momento do pagamento","Parcelamento de impostos","Isenção para pequenas empresas"],0,"No Pix ou no cartão, IBS e CBS são separados e recolhidos na hora da compra."],
+["Qual é o alvo do Imposto Seletivo?",["Alimentos básicos","Serviços de educação","Itens nocivos à saúde ou ao meio ambiente"],2,"É o chamado imposto do pecado, como cigarros e bebidas alcoólicas."],
+["Quais impostos o IBS vai substituir?",["PIS e Cofins","ICMS e ISS","IPVA e IPTU"],1,"O IBS é de estados e municípios e troca o ICMS e o ISS entre 2029 e 2032."]
+];
+var box=document.getElementById("qbox"),i=0,res=[];
+function dots(){var h='<div class="qp">';for(var k=0;k<Q.length;k++)h+='<i class="'+(k<res.length?(res[k]?'ok':'no'):(k==i?'cur':''))+'"></i>';return h+'</div>'}
+function ask(){
+ var q=Q[i];box.innerHTML=dots()+'<p class="qq">'+(i+1)+'- '+q[0]+'</p>';
+ q[1].forEach(function(o,k){var b=document.createElement("button");b.className="qo";b.textContent=o;b.onclick=function(){pick(k,b)};box.appendChild(b)});
+}
+function pick(k,b){
+ var q=Q[i],bs=box.querySelectorAll(".qo"),ok=k==q[2];
+ [].forEach.call(bs,function(x){x.disabled=true});
+ res.push(ok);bs[q[2]].classList.add("ok");if(!ok)b.classList.add("no");
+ box.querySelector(".qp").outerHTML=dots();
+ var x=document.createElement("div");x.className="qx";x.innerHTML="<b>"+(ok?"Acertou! ":"Errou. ")+"</b>"+q[3];box.appendChild(x);
+ var n=document.createElement("button");n.className="btn";n.textContent=i<Q.length-1?"Próxima pergunta":"Ver resultado";
+ n.onclick=function(){i++;if(i<Q.length)ask();else finish()};box.appendChild(n);
+}
+function finish(){
+ var sc=res.filter(Boolean).length,best=sc;
+ try{var b=parseInt(localStorage.getItem("rt_best"),10)||0;if(sc>b)localStorage.setItem("rt_best",sc);best=Math.max(b,sc)}catch(e){}
+ var h='<div class="res"><div class="em">🎉</div><h3>Parabéns! Você acertou '+sc+' de '+Q.length+' das Perguntas!</h3><p class="best">Melhor resultado neste aparelho: '+best+' de '+Q.length+'</p><div class="hist">';
+ Q.forEach(function(q,k){h+='<div class="hi" style="animation-delay:'+(k*90+300)+'ms"><span>'+(k+1)+'- '+q[0]+'</span><span class="tg '+(res[k]?'ok':'no')+'">'+(res[k]?'Acerto':'Errado')+'</span></div>'});
+ h+='</div><button class="btn" id="again">Jogar de novo</button></div>';
+ box.innerHTML=h;
+ var r=box.querySelector(".res"),c=["#0284c7","#1e3a8a","#e8a317","#16a34a","#ec4899","#8b5cf6"];
+ for(var k=0;k<44;k++){var d=document.createElement("i");d.className="cf";d.style.left=Math.random()*100+"%";d.style.background=c[k%c.length];d.style.animationDelay=Math.random()*.8+"s";d.style.animationDuration=(1.8+Math.random()*1.4)+"s";r.appendChild(d)}
+ document.getElementById("again").onclick=function(){i=0;res=[];ask()};
+}
+ask();
+})();
+</script>
+</body>
+</html>
